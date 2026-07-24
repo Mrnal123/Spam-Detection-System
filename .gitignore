@@ -1,0 +1,22 @@
+# AI tool / IDE metadata (not part of the project)
+.claude/
+.remember/
+.gemini/
+.antigravity/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+*.key
